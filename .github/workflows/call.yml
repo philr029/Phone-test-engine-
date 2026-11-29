@@ -4,9 +4,6 @@ on:
   # Allow manual trigger from the GitHub Actions UI
   workflow_dispatch:
 
-  # Run automatically every day at 9:00 AM UTC
-  schedule:
-    - cron: '0 9 * * *'
 
 permissions:
   contents: read
